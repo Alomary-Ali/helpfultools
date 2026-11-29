@@ -59,10 +59,10 @@ Strands Agents Tools مشروع مجتمعي يوفّر أدوات يمكن رب
 pip install strands-agents-tools
 ```
 
-يمكن تثبيت مجموعات تبعيات اختيارية للأدوات التي تحتاجها. المثال التالي مأخوذ من دليل المشروع:
+يمكن تثبيت مجموعات تبعيات اختيارية للأدوات التي تحتاجها. المثال التالي يستخدم أسماء الإضافات الاختيارية المعرّفة في pyproject.toml:
 
 ```bash
-pip install "strands-agents-tools[mem0_memory, use_browser, rss, use_computer]"
+pip install "strands-agents-tools[mem0-memory,local-chromium-browser,rss,use-computer]"
 ```
 
 لا تثبّت كل الإضافات تلقائياً؛ اختر الإضافات التي تحتاجها فقط، وراجع أسماء extras ومتطلباتها الحالية في [pyproject.toml](pyproject.toml).
